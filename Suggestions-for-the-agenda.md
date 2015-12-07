@@ -41,6 +41,11 @@ Please edit and add your suggestions
 #### Discuss student projects like XGAP.
 * When do we have next Google Summer of Code?
 
+#### Webgap effort with Manuel Martins
+* We hope that Manuel will attend the GAP-Sagedays,
+  and him and Markus can advance the effort to deploy GAP and HPC-GAP
+  as a Cloud/Webservice (and provide an installable webservice). 
+
 #### Commit mailing list
 
 #### Code coverage tests
