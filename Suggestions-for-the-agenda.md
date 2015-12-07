@@ -35,7 +35,7 @@ Please edit and add your suggestions
 #### Reporting 
 * Write a report together, while we all will be there
 
-Software Carpentry lesson
+#### Software Carpentry lesson
 * Contributors welcome
 
 #### Discuss student projects like XGAP.
