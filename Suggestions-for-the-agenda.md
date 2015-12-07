@@ -1,0 +1,48 @@
+Please edit and add your suggestions
+
+#### Work on converging GAP and HPC-GAP
+* See [Unifying GAP4 and HPC GAP](https://github.com/gap-system/gap/wiki/Unifying-GAP4-and-HPC-GAP) from GAP Wiki
+
+#### Understanding libGAP
+* make it a part of the release workflow for GAP 4 
+* adapt it to work with HPC-GAP
+
+#### GAP Example package
+* Add example of a package with the kernel module
+* improve documentation 
+
+#### Adapting GAPDoc to HPC-GAP
+* see [this issue](https://github.com/gap-system/gap/issues/34) for changes needed
+
+#### Documentation sprint
+* e.g. pick a chapter that lacks clarity or examples and improve i
+
+#### GAP Website
+* Hack the current front page to make it look more modern, or
+* Start a new website?
+ 
+#### Discuss development workflows
+* How to properly create issues
+
+#### GAP Coding Style conventions for the kernel and the library
+* Canonical file headers
+* Tools to validate/fix formatting?
+
+#### Documentation
+* README.md and CONTRIBUTING.md bikeshed
+* GAP Development manual
+
+#### Reporting 
+* Write a report together, while we all will be there
+
+Software Carpentry lesson
+* Contributors welcome
+
+#### Discuss student projects like XGAP.
+* When do we have next Google Summer of Code?
+
+#### Commit mailing list
+
+#### Code coverage tests
+* Set up regular check with Jenkins and publishing the results
+* Improve coverage
