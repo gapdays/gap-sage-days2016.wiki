@@ -23,10 +23,12 @@ Please edit and add your suggestions
  
 #### Discuss development workflows
 * How to properly create issues
+* If PR is updated, leave a comment if you need to inform others - otherwise nobody will be notified
 
 #### GAP Coding Style conventions for the kernel and the library
 * Canonical file headers
 * Tools to validate/fix formatting?
+* Do not mix cleaning up whitespaces with other changes
 
 #### Documentation
 * README.md and CONTRIBUTING.md bikeshed
