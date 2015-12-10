@@ -24,6 +24,7 @@ Please edit and add your suggestions
 #### Discuss development workflows
 * How to properly create issues
 * If PR is updated, leave a comment if you need to inform others - otherwise nobody will be notified
+* Collect various useful tips and tricks in one place on Wiki
 
 #### GAP Coding Style conventions for the kernel and the library
 * Canonical file headers
