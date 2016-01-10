@@ -10,6 +10,7 @@ Please edit and add your suggestions
 #### GAP Example package
 * Add example of a package with the kernel module
 * improve documentation 
+* split its appendix into a proper documentation for writing packages (as part of GAP ref manual, or a new GAP "package" manual?)
 
 #### Adapting GAPDoc to HPC-GAP
 * see [this issue](https://github.com/gap-system/gap/issues/34) for changes needed
@@ -17,7 +18,8 @@ Please edit and add your suggestions
 #### Documentation sprint
 * e.g. pick a chapter that lacks clarity or examples and improve i
 
-#### GAP Website
+#### GAP website
+* Move GapWWW and Mixer repositories to GitHub
 * Hack the current front page to make it look more modern, or
 * Start a new website?
  
@@ -60,3 +62,7 @@ Please edit and add your suggestions
 #### Code coverage tests
 * Set up regular check with Jenkins and publishing the results
 * Improve coverage
+
+#### Misc
+* kbmag: create GitHub repository, apply fixes, make new release
+* cohomolo create GitHub repository, apply fixes, make new release
