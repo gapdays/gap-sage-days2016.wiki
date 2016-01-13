@@ -58,6 +58,7 @@ Please edit and add your suggestions
 * Adapting GAPDoc to HPC-GAP (see [this issue](https://github.com/gap-system/gap/issues/34) for changes needed)
 * Modularising GAP parser/reader/UI and 
 * Connecting Jupyter to HPC-GAP as a multithreaded UI
+* Testing and adapting packages for HPC-GAP
 
 #### Understanding libGAP
 * make it a part of the release workflow for GAP 4 
