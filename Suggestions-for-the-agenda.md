@@ -48,6 +48,7 @@ Please edit and add your suggestions
 * Testing critical pull requests on Jenkins prior to merging them
 * Improving Travis CI job to run standard tests for GAP packages
 * Better documentation coverage (including more ManSections with examples)
+* Making more use of Docker (needs container for GAP.dev)
 
 ***
 
