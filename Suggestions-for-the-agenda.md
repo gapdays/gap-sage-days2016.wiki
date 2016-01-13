@@ -33,6 +33,7 @@ Please edit and add your suggestions
 * Data structures package (Markus)
 * Richard's finite fields code, maybe as example for RegisterPackageTNUM? (Markus)
 * Digraphs package (James)
+* orb: further progress
 
 #### GAP website
 * Move GapWWW and Mixer repositories to GitHub
