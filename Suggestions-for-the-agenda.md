@@ -14,6 +14,11 @@ Please edit and add your suggestions
 * Collect various useful tips and tricks in one place on Wiki
 * README.md and CONTRIBUTING.md bikeshedding
 
+#### Review old issues from github 
+* close the ones that are dead.
+* check whether bugs still exist
+* etc.
+
 #### GAP Coding Style conventions for the kernel and the library
 * Canonical file headers
 * Tools to validate/fix formatting?
