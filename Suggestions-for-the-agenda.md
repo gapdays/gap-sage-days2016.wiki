@@ -63,6 +63,7 @@ Please edit and add your suggestions
 * Modularising GAP parser/reader/UI and 
 * Connecting Jupyter to HPC-GAP as a multithreaded UI
 * Testing and adapting packages for HPC-GAP
+* How to run regression tests in parallel
 
 #### Understanding libGAP
 * make it a part of the release workflow for GAP 4 
