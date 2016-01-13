@@ -46,6 +46,7 @@ Please edit and add your suggestions
 * Code coverage: set up regular check with Jenkins and publishing the results
 * Improve code coverage
 * Testing critical pull requests on Jenkins prior to merging them
+* Improving Travis CI job to run standard tests for GAP packages 
 
 ***
 
