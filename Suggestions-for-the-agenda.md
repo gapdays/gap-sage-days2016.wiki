@@ -31,6 +31,7 @@ Please edit and add your suggestions
 * cohomolo: create GitHub repository, apply fixes, make new release
 * Example: add an example of a package with a kernel module (it's already in the development version, but not in the released one)
 * Data structures package (Markus)
+* Richard's finite fields Code (Markus)
 * Digraphs package (James)
 
 #### GAP website
