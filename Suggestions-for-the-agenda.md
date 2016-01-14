@@ -55,6 +55,7 @@ Please edit and add your suggestions
 * Improving Travis CI job to run standard tests for GAP packages
 * Better documentation coverage (including more ManSections with examples)
 * Making more use of Docker (needs container for GAP.dev)
+* Unifying manual examples with testfile tests
 
 ***
 
@@ -69,10 +70,15 @@ Please edit and add your suggestions
 * Connecting Jupyter to HPC-GAP as a multithreaded UI
 * Testing and adapting packages for HPC-GAP
 * How to run regression tests in parallel
+* New abstractions such as caching to hide as much thread-specific machinery as possible
+  in the library
+* Fully integrating the documentation
 
 #### Understanding libGAP
 * make it a part of the release workflow for GAP 4 
 * adapt it to work with HPC-GAP
+* exploring the idea of a 3 way merge to produce a single source
+   from which GAP, HPCGAP and libGAP can all be built
 
 #### Webgap effort with Manuel Martins
 * We hope that Manuel will attend the GAP-Sagedays,
