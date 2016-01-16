@@ -155,6 +155,8 @@ for (int i = 0; i < 10; ++i) {
 
 ## GAP code formatting
 
-TODO
+This should essentially match the way GAP prints functions.
+
+TODO: make sure GAP prints functions the way we want ;-), see also <https://github.com/gap-system/gap/issues/473>
 
 
