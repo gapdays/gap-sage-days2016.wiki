@@ -9,30 +9,91 @@ TODO: create a [.editorconfig](http://editorconfig.org/) file for that
 
 ## C code formatting
 
-TODO: add examples
+### Examples
 
-* Use common sense
+First, let's give some examples of code we consider well-formatted, please use it as a guidelines.
 
-* Use hugging braces
+TODO
+
+### Rules
+
+* Use common sense above all :-)
+
+* Use hugging braces:
+
+```
+int f() {
+  if (cond) {
+     statement;
+  } else {
+     statement;
+  }
+}
+```
+
+* C++ reserved words separated from opening parentheses by a white space
+  * good: `while (1) {`
+  * bad: `while(1) {`
+
+* separate parentheses and curly braces by a space
+  * good: `if (cond) {`
+  * bad `if (cond){`
+
+* commas followed by a single white space
+  *  good: `int x, y, z` or `f(a, b, c)`
+  *  bad: `int x,y,z` or `f(a,   b,c)`
+
+* semicolons followed by a single white space, if there is more after it on the line
+  * `for (int a = 0; b < c; d++)`
+  * `doSomething(e); doSomething(f);	// This is probably bad style anyway`
 
 * no bracket padding
-  * Good: `f(a + b)`,  `if (cond)`
-  * Bad `f( a + b )`,  `if ( cond )`
+  * good: `f(a + b)`,  `if (cond)`
+  * bad `f( a + b )`,  `if ( cond )`
 
-* Binary operators surrounded by spaces
-  * Good:  `1 + (a * b)`
-  * Bad:  `1+(a*b)`
+* binary operators surrounded by spaces
+  * good:  `1 + (a * b)`
+  * bad:  `1+(a*b)`
 
-* No space between unary operators and their arguments
-  * Good: `*x = -z + &y + 1`
-  * Bad: `* x = - z + & y + 1`
+* no space between unary operators and their arguments
+  * good: `*x = -z + &y + 1`
+  * bad: `* x = - z + & y + 1`
 
-* Pointer declarations: `*` should hug the variable name
-  * Good: `foo(int *x)` or `int *x, y;`
-  * Bad: `foo(int* x)` or `int* x, y;`
+* pointer declarations: `*` should hug the variable name
+  * good: `foo(int *x)` or `int *x, y;`
+  * bad: `foo(int* x)` or `int* x, y;`
+
+*  whitespace after a cast
+  * good: `const char *ptr = (const char *)foobar;`
+
 
 ## Comments
 
 * Do not fill up comments with pointless spaces
-  * Good: `/* special case for the empty blist */`
-  * Bad: `/* special case for the empty blist                       */`
+  * good: `/* special case for the empty blist */`
+  * bad: `/* special case for the empty blist                       */`
+
+* Both single-line `// ...` and multi-line comments `/* ... */` are allowed.
+  For comments that really are just on a single line, using `// ...` is slightly preferred.
+
+
+
+## Specific constructs / keywords
+
+* switch / case: (TODO: finalize this: indent `case` or not???)
+```
+switch (cond) {
+case 1:
+    statement;
+    break;
+default:
+    statement;
+    break;
+}
+
+switch (cond) {
+case 1: statement; break;
+default: statement; break;
+}
+```
+
