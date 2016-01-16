@@ -20,7 +20,7 @@ TODO
 
 * Use hugging braces (preserves vertical screen space)
 
-```
+```C
 // good
 int f() {
   if (cond) {
@@ -97,7 +97,7 @@ int f()
 
 * switch / case: (TODO: finalize this: indent `case` or not???)
 
-```
+```C
 switch (cond) {
 case 1:
     statement;
@@ -115,7 +115,7 @@ default: statement; break;
 
 * for loops
 
-```
+```C
 for (int i = 0; i < 10; ++i) {
     statement;
 }
@@ -123,7 +123,7 @@ for (int i = 0; i < 10; ++i) {
 
 * for and while loops with empty loop body: use braces
 
-```
+```C
   // good
   while (cond) { }
   
@@ -138,7 +138,7 @@ Usage of certain C99 extensions is allowed (please ask if in doubt).
 
 * declare variables anywhere you like, even in for loop condition
 
-```
+```C
 int x;
 statement;
 int y;
@@ -164,4 +164,32 @@ This means in general it is similar to the way our C code is formatted, with som
 
 TODO: make sure GAP prints functions the way we want ;-), see also <https://github.com/gap-system/gap/issues/473>
 
+### InstallMethod
+
+Calls to `InstallMethod` should be formatted as in the following example; that is, the regular parameters are indented once they spill to new lines; but the function argument starts at indention level 0:
+
+```gap
+# default: a full blown function, which starts at indention level 0
+InstallMethod( SomeOperation, "for blue objects",
+    [ IsObject ],
+    1,
+function( obj )
+    if not IsGroup( obj ) then
+        return 0;
+    else
+        return 42
+    fi;
+end );
+
+# if the function is a lambda, or the name of an existing indention, put it at indention level 1:
+InstallMethod( SomeOperation, "for blue objects",
+    [ IsObject ],
+    1,
+    obj -> 2 * obj );
+
+InstallMethod( SomeOperation, "for blue objects",
+    [ IsObject ],
+    1,
+    SomeOtherFunction );
+```
 
