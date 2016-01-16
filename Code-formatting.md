@@ -166,7 +166,8 @@ TODO: make sure GAP prints functions the way we want ;-), see also <https://gith
 
 ### InstallMethod
 
-Calls to `InstallMethod` should be formatted as in the following example; that is, the regular parameters are indented once they spill to new lines; but the function argument starts at indention level 0:
+Calls to `InstallMethod` should be formatted as follows: Both the name of the operation, and the info string, should be put on the first line, to help people who want to grep for method installations. Other parameters can be spilled on subsequent lines, and they are indentended by one level.
+The exception is the final parameter with the function to be installed. If it is a full-blown `function(...) ... end` construct, it should start on indention level 0. If it is a lambda or a function name, treat it like as other parameters. 
 
 ```gap
 # default: a full blown function, which starts at indention level 0
@@ -181,15 +182,15 @@ function( obj )
     fi;
 end );
 
-# if the function is a lambda, or the name of an existing indention, put it at indention level 1:
+# if the function is a lambda, or the name of an existing function,
+# then put it at indention level 1:
 InstallMethod( SomeOperation, "for blue objects",
     [ IsObject ],
     1,
     obj -> 2 * obj );
 
+# You do not have to spill the extra parameters to new lines
 InstallMethod( SomeOperation, "for blue objects",
-    [ IsObject ],
-    1,
-    SomeOtherFunction );
+    [ IsObject ], 1, SomeOtherFunction );
 ```
 
