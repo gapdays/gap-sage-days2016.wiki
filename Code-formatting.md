@@ -194,3 +194,6 @@ InstallMethod( SomeOperation, "for blue objects",
     [ IsObject ], 1, SomeOtherFunction );
 ```
 
+### GAP nameing conventions
+
+The GAP manual describes the conventions for GAP names, which, if used consistently, make it very easy to guess the (order of) parameters of operations. Please try to follow them. Read up on them in [Chapter 5 of the GAP reference manual](http://www.gap-system.org/Manuals/doc/ref/chap5.html#X81F732457F7BC851).
