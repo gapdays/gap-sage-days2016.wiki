@@ -157,6 +157,11 @@ for (int i = 0; i < 10; ++i) {
 
 This should essentially match the way GAP prints functions.
 
+This means in general it is similar to the way our C code is formatted, with some notable exceptions:
+
+* inner bracket padding is allowed, especially if it improves readability
+* ...
+
 TODO: make sure GAP prints functions the way we want ;-), see also <https://github.com/gap-system/gap/issues/473>
 
 
