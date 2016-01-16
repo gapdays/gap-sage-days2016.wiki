@@ -5,23 +5,23 @@ The following are for both kernel (C) and library (GAP) code:
 * 4 spaces per level (and not 2 or 3 or ...)
 * maximal line length: 78 (with exceptions possible in justified cases)
 
-TODO: create a [.editorconfig](http://editorconfig.org/) file for that
+TODO
+  * create a [.editorconfig](http://editorconfig.org/) file for that
+  * create a `.clang-format` file for GAP (Max already has one)
+  * provide settings for emacs, vim and other popular editors which help
+    people to use our style
+
 
 ## C code formatting
 
-### Examples
-
-First, let's give some examples of code we consider well-formatted, please use it as a guidelines.
-
-TODO
-
-### Rules
+### General
 
 * Use common sense above all :-)
 
-* Use hugging braces:
+* Use hugging braces (preserves vertical screen space)
 
 ```
+// good
 int f() {
   if (cond) {
      statement;
@@ -29,45 +29,60 @@ int f() {
      statement;
   }
 }
+
+// bad
+int f()
+{
+  if (cond)
+  {
+     statement;
+  }
+  else
+   {
+     statement;
+   }
+}
+
 ```
 
-* C++ reserved words separated from opening parentheses by a white space
+* separate reserved keywords from opening parentheses by a single whitespace
   * good: `while (1) {`
   * bad: `while(1) {`
 
-* separate parentheses and curly braces by a space
+* separate parentheses and curly braces by a single whitespace
   * good: `if (cond) {`
   * bad `if (cond){`
 
-* commas followed by a single white space
+* follow commas by a single whitespace
   *  good: `int x, y, z` or `f(a, b, c)`
   *  bad: `int x,y,z` or `f(a,   b,c)`
 
-* semicolons followed by a single white space, if there is more after it on the line
+* follow semicolons by a single whitespace, if there is more after it on the line
   * `for (int a = 0; b < c; d++)`
   * `doSomething(e); doSomething(f);	// This is probably bad style anyway`
 
-* no bracket padding
+* no inner bracket padding
   * good: `f(a + b)`,  `if (cond)`
   * bad `f( a + b )`,  `if ( cond )`
 
-* binary operators surrounded by spaces
-  * good:  `1 + (a * b)`
-  * bad:  `1+(a*b)`
+* surround binary operators by spaces
+  * good:  `x = 1 + (a * b);`
+  * bad:  `x=1+(a*b);`
 
 * no space between unary operators and their arguments
   * good: `*x = -z + &y + 1`
   * bad: `* x = - z + & y + 1`
 
-* pointer declarations: `*` should hug the variable name
+* pointer declarations: `*` should hug the variable name and be separate from the type name
   * good: `foo(int *x)` or `int *x, y;`
   * bad: `foo(int* x)` or `int* x, y;`
 
-*  whitespace after a cast
+* do not put whitespace after a cast
   * good: `const char *ptr = (const char *)foobar;`
+  * bad: `const char *ptr = (const char *) foobar;`
 
 
-## Comments
+### Comments
 
 * Do not fill up comments with pointless spaces
   * good: `/* special case for the empty blist */`
@@ -78,9 +93,10 @@ int f() {
 
 
 
-## Specific constructs / keywords
+### Specific constructs / keywords
 
 * switch / case: (TODO: finalize this: indent `case` or not???)
+
 ```
 switch (cond) {
 case 1:
@@ -96,4 +112,49 @@ case 1: statement; break;
 default: statement; break;
 }
 ```
+
+* for loops
+
+```
+for (int i = 0; i < 10; ++i) {
+    statement;
+}
+```
+
+* for and while loops with empty loop body: use braces
+
+```
+  // good
+  while (cond) { }
+  
+  // bad
+  while (cond);
+```
+
+
+### C99
+
+Usage of certain C99 extensions is allowed (please ask if in doubt).
+
+* declare variables anywhere you like, even in for loop condition
+
+```
+int x;
+statement;
+int y;
+for (int i = 0; i < 10; ++i) {
+    statement;
+}
+```
+
+* use of single line `//` comments is allowed
+
+* Things defined in inttypes.h resp. stdint.h may be used
+
+
+
+## GAP code formatting
+
+TODO
+
 
