@@ -24,25 +24,25 @@ Please edit and add your suggestions
 * Tools to validate/fix formatting?
 * Do not mix cleaning up whitespaces with other changes
 * Policy about extra spaces at the end of the line
-* Writing up a proposal specifying this
+* Writing up a proposal specifying this (see https://github.com/gapdays/gap-sage-days2016/wiki/Code-formatting)
 
 #### Documentation sprints
 * GAP Development manual
 * Documentation for package authors
-* Split the appendix of the Example package into a proper documentation for writing packages (as part of GAP ref manual, or a new GAP "package" manual?)
+* Split the appendix of the Example package into a proper documentation for writing packages (as part of GAP ref manual, or a new GAP "package" manual?): (see see https://github.com/gap-system/gap/pull/484)
 
 #### Work on GAP packages:
-* kbmag: create GitHub repository, apply fixes, make new release
-* cohomolo: create GitHub repository, apply fixes, make new release
+* kbmag: create GitHub repository, apply fixes, make new release (see https://github.com/gap-packages/kbmag)
+* cohomolo: create GitHub repository, apply fixes, make new release (see https://github.com/gap-packages/cohomolo)
 * Example: add an example of a package with a kernel module (it's already in the development version, but not in the released one)
 * Data structures package (Markus)
 * Richard's finite fields code, maybe as example for RegisterPackageTNUM? (Markus)
 * Digraphs package (James)
-* orb: further progress
-* Vector enumeration
+* orb: further progress (see https://github.com/gap-packages/orb)
+* Vector enumeration (see https://github.com/gap-packages/ve)
 
 #### GAP website
-* Move GapWWW and Mixer repositories to GitHub
+* Move GapWWW and Mixer repositories to GitHub (see https://github.com/gap-system/GapWWW and https://github.com/gap-system/Mixer)
 * Hack the current front page to make it look more modern, or
 * Start a new website?
 
