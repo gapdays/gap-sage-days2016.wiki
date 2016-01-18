@@ -17,10 +17,6 @@ TODO: write this
   * But remember, for now this should be limited to new code only.
 
 ## TODO
-  * create a [.editorconfig](http://editorconfig.org/) file with the basic requirements 
-  * similarly provide settings for emacs, vim and other popular editors which make it
-    convenient for people to use our style
-  * create a `.clang-format` file for GAP (Max already has one)
   * update the GAP code printing code in GAP as needed to match this
     * e.g. get rid of the extra space after `local` and before `then` and `do`?
       See issue https://github.com/gap-system/gap/issues/473
@@ -220,3 +216,64 @@ InstallMethod( SomeOperation, "for blue objects",
 ### GAP nameing conventions
 
 The GAP manual describes the conventions for GAP names, which, if used consistently, make it very easy to guess the (order of) parameters of operations. Please try to follow them. Read up on them in [Chapter 5 of the GAP reference manual](http://www.gap-system.org/Manuals/doc/ref/chap5.html#X81F732457F7BC851).
+
+
+## Miscellaneous
+
+### clang-format
+
+The following is `.clang-format` file I once created to reformat the GAP C code. I have not verified whether it matches the above 100%, but it should be at least reasonably close and thus provide a good starting point.
+```
+# For information on the settings in this file, please consult
+# http://clang.llvm.org/docs/ClangFormatStyleOptions.html
+
+
+# Basic indention settings
+UseTab: Never
+IndentWidth: 4
+ColumnLimit: 78
+MaxEmptyLinesToKeep: 2
+
+BreakBeforeBraces: Attach
+
+Cpp11BracedListStyle: false
+
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 4
+
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: false
+
+BinPackParameters: false
+PointerBindsToType: false
+```
+
+### EditorConfig
+
+Here is a simple `.editorconfig` file (see <http://EditorConfig.org>) 
+```
+# See http://EditorConfig.org
+
+# This is the top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file.
+# But do not trim trailing whitespaces -- while we
+# want that eventually, it just causes pain right now,
+# if it pollutes commits.
+[*]
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = false
+indent_style = space
+indent_size = 4
+charset = utf-8
+
+# In Makefile one must use tab indentation
+[Makefile*]
+indent_style = tab
+```
+
+### TODO: provide default settings for other editors
+Provide settings for emacs, vim and other popular editors which make it convenient for people to use our style.
