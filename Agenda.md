@@ -7,7 +7,9 @@
   *        afterwards: discussion; make a list of action items
 
 * Tuesday
-  * ...
+  * 10:00: Nicolas Thiery, Volker Braun, "Contributing to Sage"  
+  * 10:45: Max Horn, Alex Konovalov, Markus Pfeiffer, "Contributing to GAP"
+           possibly with discussion of certain details
 
 * Wednesday
   * ...
