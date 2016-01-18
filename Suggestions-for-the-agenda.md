@@ -41,6 +41,7 @@ Please edit and add your suggestions
 * Digraphs package (James)
 * orb: further progress (see https://github.com/gap-packages/orb)
 * Vector enumeration (see https://github.com/gap-packages/ve)
+* Get more packages migrated under https://github.com/gap-packages
 
 #### GAP website
 * Move GapWWW and Mixer repositories to GitHub (see https://github.com/gap-system/GapWWW and https://github.com/gap-system/Mixer)
