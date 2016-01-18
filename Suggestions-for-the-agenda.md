@@ -99,6 +99,11 @@ Please edit and add your suggestions
 #### Discuss student projects like XGAP.
 * When do we have next Google Summer of Code?
 
+#### GAP packages in Sage.
+
+#### Further integration/avoidance of code duplication; 
+* e.g. could GAP interface to Normaliz be used in Sage with minimum effort?
+
 #### Training materials for the next CoDiMa Training School
 * GAP Software Carpentry lesson - contributors welcome
 * SageMath Software Carpentry lesson - initial setup
