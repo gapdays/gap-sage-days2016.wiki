@@ -1,6 +1,6 @@
 # Why do we need a code formatting guidelines?
 
-TODO: write this?
+TODO: write this
 
 # Basics
 
