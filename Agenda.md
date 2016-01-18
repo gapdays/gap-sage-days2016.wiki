@@ -14,6 +14,7 @@
            (This is on Tuesday to maybe give people some time to think on points raised during Volker's talk)
   * 15:00: Julia/Transpiler/Interfacing with other software?
            (This is somewhat related to the previous topic)
+  * 16:00: GAP internals meeting (Max, Reimer, Steve, Chris, Markus, Alex, James, etc?)
 
 * Wednesday
   * ...
