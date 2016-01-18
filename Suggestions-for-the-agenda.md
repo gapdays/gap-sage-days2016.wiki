@@ -100,6 +100,8 @@ Please edit and add your suggestions
 * When do we have next Google Summer of Code?
 
 #### GAP packages in Sage.
+* Making more GAP packages available in Sage
+* Ideally, it would have been much easier if GAP had functionality to install packages, akin to Python's pip...
 
 #### Further integration/avoidance of code duplication; 
 * e.g. could GAP interface to Normaliz be used in Sage with minimum effort?
