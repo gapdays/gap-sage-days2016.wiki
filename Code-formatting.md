@@ -1,23 +1,37 @@
-# Why do we need a code formatting guidelines?
+## Why?
+
+Why do we need a code formatting guidelines?
 
 TODO: write this
 
-# Basics
+## When and how to reformat my code?
+
+* Do *not* reformat big bunches of code right now!
+  * We may eventually do this, but for now, only *new* code should follow these rules. Any such reformatting complicates merges between `master` and `hpcgap-default`. In particular larger code reformatting changes should only (if ever) happen after we unified the two branches.
+* *Never* make mix reformatting and logic changes
+  * If you fix a bug or add a feature, and at the same time (in the same commit) reformat the code, then this makes it hard to spot what you actually did by looking at the diff. Thus, it makes code review very hard if not impossible.
+* For GAP code, you can use `Display(func);` to let GAP format your function, to get a basic idea how it should look.
+  * Unfortunately, this strips comments, so for now this is of limited use. We hope to be able to provide a proper code reformatter for GAP code in the future
+* For C code, using [clang-format](http://clang.llvm.org/docs/ClangFormat.html) probably is the best tool
+  * We will provide a settings file for it which respects the guidelines described below, and which you can use to format a function or a whole file
+  * But remember, for now this should be limited to new code only.
+
+## TODO
+  * create a [.editorconfig](http://editorconfig.org/) file with the basic requirements 
+  * similarly provide settings for emacs, vim and other popular editors which make it
+    convenient for people to use our style
+  * create a `.clang-format` file for GAP (Max already has one)
+  * update the GAP code printing code in GAP as needed to match this
+    * e.g. get rid of the extra space after `local` and before `then` and `do`?
+      See issue https://github.com/gap-system/gap/issues/473
+
+## General requirements
 
 The following are for both kernel (C) and library (GAP) code:
 * spaces (and not tabs) for indention
 * 4 spaces per level (and not 2 or 3 or ...)
 * maximal line length: 78 (with exceptions possible in justified cases)
-
-TODO
-  * create a [.editorconfig](http://editorconfig.org/) file for that
-  * create a `.clang-format` file for GAP (Max already has one)
-  * provide settings for emacs, vim and other popular editors which help
-    people to use our style
-  * update the GAP code printing code in GAP as needed to match this
-    * e.g. get rid of the extra space after `local` and before `then` and `do`?
-      See issue https://github.com/gap-system/gap/issues/473
-
+* avoid trailing spaces on lines
 
 ## C code formatting
 
