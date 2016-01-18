@@ -94,3 +94,11 @@
 * Nicolas/Volker: "How to contribute to Sage?"  (6)
 * 
 
+
+## Outcomes
+
+* GAP in the cloud
+ - Install JupyterHub as an authentication frontend on the Azure machine
+ - Create a mechanism to start a pthread for replying to asynchronous events in GAP
+ - Distribute the Jupyter Kernel with the main GAP distribution?
+
