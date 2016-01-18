@@ -4,9 +4,9 @@
    * demo the Jupyter kernel
    * explain... (what is it, how does it work, ...)
    * ... future work..
-* Improve the installation of GAP on SageMath cloud
-  * more packages
-  * make GAP Jupyter kernel available
+* Improve the installation of GAP in SageMath and in SageMath cloud
+  * make more (all) packages available
+  * for the cloud: make GAP Jupyter kernel available
   * HPC-GAP
   * ...
 * libGAP
@@ -42,6 +42,23 @@
    * e.g. semigroup representation theory...
    * implement some algorithms...
    * 
+* wrap up some of the work and topics from the coding sprint
+   * finish work on GAP Coding Style conventions
+   * move live GAP website to use new repository
+   * make datastructures package release
+   * commit mailing list 
+   * ...
+* Welcome to new contributors to our systems
+   * How to make your first contribution to GAP
+   * How to make your first contribution to SageMath
+* Teaching material
+   * setup repository for Software carpentry lessons on SageMath
+   * improve Software carpentry lessons on GAP
+* Google Summer of Code ??
+   * will SageMath apply again this year?
+   * if yes, GAP could probably join it -> need project ideas and mentors
+* 
+
 
 ## Timetable
 
