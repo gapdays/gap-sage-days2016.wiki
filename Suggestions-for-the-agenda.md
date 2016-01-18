@@ -49,6 +49,7 @@ Please edit and add your suggestions
 * Start a new website?
 
 #### Commit mailing list
+* Now at https://gap-system.org/mailman/listinfo/commit
 
 #### Regression tests
 * Code coverage: set up regular check with Jenkins and publishing the results
