@@ -76,8 +76,8 @@
    * setup repository for Software carpentry lessons on SageMath
    * improve Software carpentry lessons on GAP
 * Google Summer of Code ??
-   * will SageMath apply again this year?
-   * if yes, GAP could probably join it -> need project ideas and mentors
+   * SageMath will apply again this year, and GAP can join
+   * please add project ideas and mentors on [Sage's GSOC 2016 page](http://wiki.sagemath.org/GSoC/2016)
 * 
 
 ## Talks and tutorials
