@@ -1,3 +1,7 @@
+# Why do we need a code formatting guidelines?
+
+TODO: write this?
+
 # Basics
 
 The following are for both kernel (C) and library (GAP) code:
@@ -10,6 +14,9 @@ TODO
   * create a `.clang-format` file for GAP (Max already has one)
   * provide settings for emacs, vim and other popular editors which help
     people to use our style
+  * update the GAP code printing code in GAP as needed to match this
+    * e.g. get rid of the extra space after `local` and before `then` and `do`?
+      See issue https://github.com/gap-system/gap/issues/473
 
 
 ## C code formatting
