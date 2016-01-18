@@ -15,7 +15,8 @@
   * ...
 
 * Thursday
-  * ...
+  * 16:00: All who are there: report on activities
+           (possibly Friday morning, but Max is already gone)
 
 * Friday
   * ...
