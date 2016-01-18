@@ -1,6 +1,6 @@
 This file contains recommendations on how code contributed to GAP should be formatted.
 
-## Why code formatting guidelines?
+## Why code formatting recommendations?
 
 TODO: write this
 
@@ -13,7 +13,7 @@ TODO: write this
 * For GAP code, you can use `Display(func);` to let GAP format your function, to get a basic idea how it should look.
   * Unfortunately, this strips comments, so for now this is of limited use. We hope to be able to provide a proper code reformatter for GAP code in the future
 * For C code, using [clang-format](http://clang.llvm.org/docs/ClangFormat.html) probably is the best tool
-  * We will provide a settings file for it which respects the guidelines described below, and which you can use to format a function or a whole file
+  * We will provide a settings file for it which respects the recommendations described below, and which you can use to format a function or a whole file
   * But remember, for now this should be limited to new code only.
 
 ## TODO
