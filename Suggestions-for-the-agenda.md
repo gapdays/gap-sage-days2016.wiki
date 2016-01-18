@@ -13,6 +13,7 @@ Please edit and add your suggestions
 * If PR is updated, leave a comment if you need to inform others - otherwise nobody will be notified
 * Collect various useful tips and tricks in one place on Wiki
 * README.md and CONTRIBUTING.md bikeshedding
+* Started here: https://github.com/gap-system/gap/wiki/FAQ (see also https://github.com/gap-system/gap/wiki in general)
 
 #### Review old issues from github 
 * close the ones that are dead.
