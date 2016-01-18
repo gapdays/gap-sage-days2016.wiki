@@ -1,6 +1,6 @@
-## Why?
+This file contains recommendations on how code contributed to GAP should be formatted.
 
-Why do we need a code formatting guidelines?
+## Why code formatting guidelines?
 
 TODO: write this
 
@@ -170,7 +170,9 @@ for (int i = 0; i < 10; ++i) {
 
 * use of single line `//` comments is allowed
 
-* Things defined in inttypes.h resp. stdint.h may be used
+* Things defined in `inttypes.h` respectively `stdint.h may be used
+
+* ... ?
 
 
 
@@ -187,7 +189,7 @@ TODO: make sure GAP prints functions the way we want ;-), see also <https://gith
 
 ### InstallMethod
 
-Calls to `InstallMethod` should be formatted as follows: Both the name of the operation, and the info string, should be put on the first line, to help people who want to grep for method installations. Other parameters can be spilled on subsequent lines, and they are indentended by one level.
+Calls to `InstallMethod` should be formatted as follows: Both the name of the operation, and the info string, should be put on the first line, to help people who want to grep for method installations. Other parameters can be spilled on subsequent lines, and they are indented by one level.
 The exception is the final parameter with the function to be installed. If it is a full-blown `function(...) ... end` construct, it should start on indention level 0. If it is a lambda or a function name, treat it like as other parameters. 
 
 ```gap
