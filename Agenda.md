@@ -1,3 +1,24 @@
+## Timetable
+
+* Monday
+  * 11:30: Markus Pfeiffer, "GAP in the cloud"
+  *        afterwards: discussion
+  * 14:00: Volker Braun: "libGAP"
+  *        afterwards: discussion; make a list of action items
+
+* Tuesday
+  * ...
+
+* Wednesday
+  * ...
+
+* Thursday
+  * ...
+
+* Friday
+  * ...
+
+
 ## Topics we want to discuss
 
 * Introduce webpage for GAP in the cloud
@@ -59,20 +80,11 @@
    * if yes, GAP could probably join it -> need project ideas and mentors
 * 
 
+## Talks and tutorials
 
-## Timetable
+* Markus Pfeiffer: "GAP in the cloud"  (11)
+* Volker Braun: "libGAP" (16)
+* XYZ: "How to contribute to GAP?"  (3)
+* Nicolas/Volker: "How to contribute to Sage?"  (6)
+* 
 
-* Monday
-  * ...
-
-* Tuesday
-  * ...
-
-* Wednesday
-  * ...
-
-* Thursday
-  * ...
-
-* Friday
-  * ...
