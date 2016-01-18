@@ -6,24 +6,33 @@ We invite everyone to contribute by submitting patches,
 pull requests, and bug reports. We would like to make the contributing
 process as easy as possible.
 
-## Issue reporting and code contributions
+## General remarks
 
 * Before you report an issue, or wish to add functionality, please try
   and check to see if there are existing
   [issues](https://github.com/gap-system/gap/issues) or
   [pull requests](https://github.com/gap-system/gap/pulls).
   We do not want you wasting your time duplicating somebody else's work.
-* For substantial changes it is also advisable to contact us before
+
+
+## Issue reporting
+
+* TODO
+
+## Code contributions
+
+* For substantial changes it is advisable to contact us before
   you start work to discuss your ideas.
 * You should be prepared to wait until your pull request or patch
   has been discussed and authorized prior to its inclusion. We might
   also ask for you to adapt your changes to make them suitable for
   inclusion.
 * To help increase the chance of your pull request being accepted:
-  * Run the tests.
+  * Clearly explain what your change does, and why it is beneficial.
+  * Run the tests (`make testinstall`, and if that works: `make teststandard`).
   * Update the documentation, tests, examples, guides, and whatever
     else is affected by your contribution.
-  * Use appropriate code formatting for both C and GAP.
+  * Use appropriate code formatting for both C and GAP. **TODO: link to code formatting guide**
 * *The Campsite Rule*
   A basic rule when contributing to GAP is the **campsite rule**:
   leave the codebase in better condition than you found it.
