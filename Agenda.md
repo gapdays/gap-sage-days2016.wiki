@@ -17,7 +17,7 @@
            (This is somewhat related to the previous topic)
 
 * Wednesday
-  * ...
+  * 14:00: Max, Chris, Markus: *hack* on the datastructures package
 
 * Thursday
   * 16:00: All who are there: report on activities
