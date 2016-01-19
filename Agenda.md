@@ -17,7 +17,7 @@
            (This is somewhat related to the previous topic)
 
 * Wednesday
-  * 10:00: Max, Alex, Sebastian: Join several release tools
+  * 10:00: Max, Alex, Sebastian: Join several release tools (and if people are interested in [ReleaseTools](https://github.com/fingolfin/ReleaseTools), we can also give a brief demo how to use it to make a package release super-easy, at leasst for packages hosted on GitHub).
   * 14:00: Max, Chris, Markus: *hack* on the datastructures package
 
 * Thursday
