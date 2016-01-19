@@ -17,6 +17,7 @@
            (This is somewhat related to the previous topic)
 
 * Wednesday
+  * 10:00: Max, Alex, Sebastian: Join several release tools
   * 14:00: Max, Chris, Markus: *hack* on the datastructures package
 
 * Thursday
