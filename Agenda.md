@@ -18,6 +18,7 @@
 
 * Wednesday
   * 10:00: Max, Alex, Sebastian: Join several release tools (and if people are interested in [ReleaseTools](https://github.com/fingolfin/ReleaseTools), we can also give a brief demo how to use it to make a package release super-easy, at leasst for packages hosted on GitHub).
+  * 11:30: Nicolas, Sebastian, Luca: Docker containers
   * 14:00: Max, Chris, Markus: *hack* on the datastructures package
 
 * Thursday
@@ -87,7 +88,8 @@
 * Google Summer of Code ??
    * SageMath will apply again this year, and GAP can join
    * please add project ideas and mentors on [Sage's GSOC 2016 page](http://wiki.sagemath.org/GSoC/2016)
-* 
+* Docker containers
+*
 
 ## Talks and tutorials
 
