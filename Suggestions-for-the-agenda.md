@@ -38,7 +38,7 @@ Please edit and add your suggestions
 * Example: add an example of a package with a kernel module (it's already in the development version, but not in the released one)
 * Data structures package (Markus)
 * Richard's finite fields code, maybe as example for RegisterPackageTNUM? (Markus)
-* Digraphs package (James)
+* Digraphs package (James) - see http://www-groups.mcs.st-andrews.ac.uk/~jamesm/digraphs.php
 * orb: further progress (see https://github.com/gap-packages/orb)
 * Vector enumeration (see https://github.com/gap-packages/ve)
 * Get more packages migrated under https://github.com/gap-packages
@@ -109,8 +109,8 @@ Please edit and add your suggestions
 * e.g. could GAP interface to Normaliz be used in Sage with minimum effort?
 
 #### Training materials for the next CoDiMa Training School
-* GAP Software Carpentry lesson - contributors welcome
-* SageMath Software Carpentry lesson - initial setup
+* GAP Software Carpentry lesson - contributors welcome (see https://github.com/alex-konovalov/gap-lesson)
+* SageMath Software Carpentry lesson - initial setup (done at https://github.com/alex-konovalov/sage-lesson) 
 
 #### Final reporting 
 * Write a report and/or blog post together, while we all will be there
