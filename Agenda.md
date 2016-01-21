@@ -19,9 +19,10 @@
 * Wednesday
   * 10:00: Max, Alex, Sebastian: Join several release tools (and if people are interested in [ReleaseTools](https://github.com/fingolfin/ReleaseTools), we can also give a brief demo how to use it to make a package release super-easy, at leasst for packages hosted on GitHub).
   * 11:30: Nicolas, Sebastian, Luca: Docker containers
-  * 14:00: Max, Chris, Markus: *hack* on the datastructures package
 
 * Thursday
+  * 11:00-13:00, 16:00--open end: Max, Chris, Markus: *hack* on the datastructures package
+  * 14:00: Chris, Markus, Max, Reimer, Steve: plan concrete steps for HPC-GAP merger
   * 16:00: All who are there: report on activities
            (possibly Friday morning, but Max is already gone)
 
