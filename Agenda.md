@@ -22,7 +22,7 @@
 
 * Thursday
   * 11:00-13:00, 16:00--open end: Max, Chris, Markus: *hack* on the datastructures package
-  * 14:00: Chris, Markus, Max, Reimer, Steve: plan concrete steps for HPC-GAP merger
+  * 14:00: Alex, Chris, Markus, Max, Reimer, Steve: plan concrete steps for HPC-GAP merger
   * 16:00: All who are there: report on activities
            (possibly Friday morning, but Max is already gone)
 
