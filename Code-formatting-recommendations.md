@@ -30,13 +30,24 @@ Beyond that, for those of us who wish to write code in a globally consistent way
     * e.g. get rid of the extra space after `local` and before `then` and `do`?
       See issue https://github.com/gap-system/gap/issues/473
 
-## General requirements
+## General remarks
 
 The following are for both kernel (C) and library (GAP) code:
-* spaces (and not tabs) for indention
-* 4 spaces per level (and not 2 or 3 or ...)
+* never use tabs to indent code! Use simple whitespace instead.
+  * different people use different tab settings; 4 and 8 are common, but also 2, 3 and others are not unheard of. As a result, people have to adjust their tab settings to read your code. And if the next function was written by somebody with another tab seting, one has to adjust the tab settings again as one switches between the two function
+* NEVER EVER mix tabs and spaces.
+  * This results in the worst of all situations. 
+  * Unfortunately, at least on popular editor (emacs) uses this as a default setting. Please turn it of.
+* we recommend 4 spaces per indention level
+  * a frequently seen alternative in existing code is to use 2 spaces, which should be OK, too.
+  * but please do not use anything other than 2 or 4
 * maximal line length: 78 (with exceptions possible in justified cases)
+  * historically, this is to accomodate people editing code on terminals which are limited to 80 characters (minus 2 to accomodate for e.g. scrollbars)
+  * while terminal may not be relevant anymore, overlong lines still make reading harder (this is why newspapers use columns: wide text is difficult to parse correctly for humans)
+  * that said, if your code is indentend deeply, it may certainly be OK to break this rule, but
+    please think about it first
 * avoid trailing spaces on lines
+* end your files with a single newline
 
 ## C code formatting
 
