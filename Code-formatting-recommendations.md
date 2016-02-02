@@ -1,18 +1,27 @@
-This file contains recommendations on how code contributed to GAP should be formatted.
+This file contains recommendations on how code contributed to GAP itself (kernel and library) should be formatted.
 
-## Why code formatting recommendations?
+## Preamble: Why code formatting recommendations?
 
-TODO: write this
+Formatting code in a clean, readable way is important. These guidelines are meant to encourage that. 
+
+We reserve the liberty of reject code contributions for GAP which are formatted in a fashion that makes understanding the code difficult. We may point potential contributors to this guideline to help them get an idea of what we consider good formatting.
+
+That said, in the end, common sense will decide -- this is not about counting individual spaces, but about readability and internal consistency of code.
+
+Beyond that, for those of us who wish to write code in a globally consistent way, this guide makes some specific suggestions as to how to format specific kinds of code. These are not binding, but we encourage everybody to consider following them, even package authors.
+
 
 ## When and how to reformat my code?
 
-* Do *not* reformat big bunches of code right now!
-  * We may eventually do this, but for now, only *new* code should follow these rules. Any such reformatting complicates merges between `master` and `hpcgap-default`. In particular larger code reformatting changes should only (if ever) happen after we unified the two branches.
-* *Never* make mix reformatting and logic changes
+* Do *not* reformat big bunches of existing code in the GAP codebase right now!
+  * We may eventually do this, but for now, only *new* code contribution should be (re)formatted according to these rules. Any such reformatting complicates merges between `master` and `hpcgap-default`, and makes the output of `git annotate` less useful. * *Never* make mix reformatting and logic changes
   * If you fix a bug or add a feature, and at the same time (in the same commit) reformat the code, then this makes it hard to spot what you actually did by looking at the diff. Thus, it makes code review very hard if not impossible.
+* When editing an existing function, always try to match the surrounding code.
+  * So if the function uses 2-space indents, do that, too.
+  * Rationale: Code can be very confusing if in the middle of it the formatting changes - some of the worst examples mix tabs and spaces, leading to a result that is hard to read with any tab setting. Please avoid that.
 * For GAP code, you can use `Display(func);` to let GAP format your function, to get a basic idea how it should look.
   * Unfortunately, this strips comments, so for now this is of limited use. We hope to be able to provide a proper code reformatter for GAP code in the future
-* For C code, using [clang-format](http://clang.llvm.org/docs/ClangFormat.html) probably is the best tool
+* For C code, [clang-format](http://clang.llvm.org/docs/ClangFormat.html) is a great formatting tool
   * We will provide a settings file for it which respects the recommendations described below, and which you can use to format a function or a whole file
   * But remember, for now this should be limited to new code only.
 
