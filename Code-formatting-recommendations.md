@@ -2,13 +2,18 @@ This file contains recommendations on how code contributed to GAP itself (kernel
 
 ## Preamble: Why code formatting recommendations?
 
-Formatting code in a clean, readable way is important. These guidelines are meant to encourage that. 
+Formatting code in a clean, readable way is an important for code hygiene, and as such a well-established norm for any larger software project, such as GAP. To whit, most of these projects recommend or even rigorously enforce code formatting guidelines. A few examples:
+* [LLVM coding standards](http://llvm.org/docs/CodingStandards.html)
+* [Google’s C++ style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+* [Chromium’s style guide](http://www.chromium.org/developers/coding-style)
+* [Mozilla’s style guide](https://developer.mozilla.org/en-US/docs/Developer_Guide/Coding_Style)
+* [WebKit’s style guide](http://www.webkit.org/coding/coding-style.html)
 
-We reserve the liberty of reject code contributions for GAP which are formatted in a fashion that makes understanding the code difficult. We may point potential contributors to this guideline to help them get an idea of what we consider good formatting.
+While we do not wish to force any specific formatting rules on anybody, we nevertheless reserve the liberty of rejecting code contributions for GAP which are formatted in a fashion that makes understanding the code difficult. We may then point potential contributors to this guideline to help them get an idea of what we consider good formatting.
 
-That said, in the end, common sense will decide -- this is not about counting individual spaces, but about readability and internal consistency of code.
+That said, in the end, common sense has precedence -- this is not about counting individual spaces, but about readability and internal consistency of code.
 
-Beyond that, for those of us who wish to write code in a globally consistent way, this guide makes some specific suggestions as to how to format specific kinds of code. These are not binding, but we encourage everybody to consider following them, even package authors.
+Beyond that, for those of us who wish to write code in a globally consistent way, this guide helps us to coordinate by making some specific suggestions as to how to format specific kinds of code. These are not binding, but we encourage everybody to consider following them, even package authors.
 
 
 ## When and how to reformat my code?
@@ -34,7 +39,7 @@ Beyond that, for those of us who wish to write code in a globally consistent way
 
 The following are for both kernel (C) and library (GAP) code:
 * never use tabs to indent code! Use simple whitespace instead.
-  * different people use different tab settings; 4 and 8 are common, but also 2, 3 and others are not unheard of. As a result, people have to adjust their tab settings to read your code. And if the next function was written by somebody with another tab seting, one has to adjust the tab settings again as one switches between the two function
+  * different people use different tab settings; 4 and 8 are common, but also 2, 3 and others are not unheard of. As a result, people have to adjust their tab settings to read your code. And if the next function was written by somebody with another tab setting, one has to adjust the tab settings again as one switches between the two function
 * NEVER EVER mix tabs and spaces.
   * This results in the worst of all situations. 
   * Unfortunately, at least on popular editor (emacs) uses this as a default setting. Please turn it of.
@@ -42,9 +47,9 @@ The following are for both kernel (C) and library (GAP) code:
   * a frequently seen alternative in existing code is to use 2 spaces, which should be OK, too.
   * but please do not use anything other than 2 or 4
 * maximal line length: 78 (with exceptions possible in justified cases)
-  * historically, this is to accomodate people editing code on terminals which are limited to 80 characters (minus 2 to accomodate for e.g. scrollbars)
+  * historically, this is to accommodate people editing code on terminals which are limited to 80 characters (minus 2 to accommodate for e.g. scrollbars)
   * while terminal may not be relevant anymore, overlong lines still make reading harder (this is why newspapers use columns: wide text is difficult to parse correctly for humans)
-  * that said, if your code is indentend deeply, it may certainly be OK to break this rule, but
+  * that said, if your code is indented deeply, it may certainly be OK to break this rule, but
     please think about it first
 * avoid trailing spaces on lines
 * end your files with a single newline
@@ -233,7 +238,7 @@ InstallMethod( SomeOperation, "for blue objects",
     [ IsObject ], 1, SomeOtherFunction );
 ```
 
-### GAP nameing conventions
+### GAP name conventions
 
 The GAP manual describes the conventions for GAP names, which, if used consistently, make it very easy to guess the (order of) parameters of operations. Please try to follow them. Read up on them in [Chapter 5 of the GAP reference manual](http://www.gap-system.org/Manuals/doc/ref/chap5.html#X81F732457F7BC851).
 
