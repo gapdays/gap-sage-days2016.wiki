@@ -44,9 +44,9 @@ The following are for both kernel (C) and library (GAP) code:
   * This results in the worst of all situations. 
   * Unfortunately, at least on popular editor (emacs) uses this as a default setting. Please turn it of.
 * we recommend 4 spaces per indention level
-  * a frequently seen alternative in existing code is to use 2 spaces, which should be OK, too.
+  * a frequently seen alternative in existing code is to use 2 spaces, which is also fine.
   * but please do not use anything other than 2 or 4
-* maximal line length: 78 (with exceptions possible in justified cases)
+* maximal line length: 78 (with exceptions possible in justified cases; use common sense)
   * historically, this is to accommodate people editing code on terminals which are limited to 80 characters (minus 2 to accommodate for e.g. scrollbars)
   * while terminal may not be relevant anymore, overlong lines still make reading harder (this is why newspapers use columns: wide text is difficult to parse correctly for humans)
   * that said, if your code is indented deeply, it may certainly be OK to break this rule, but
@@ -60,19 +60,23 @@ The following are for both kernel (C) and library (GAP) code:
 
 * Use common sense above all :-)
 
-* Use hugging braces (preserves vertical screen space)
+* Use hugging braces (preserves vertical screen space). But place `else` on new line, to make it easy to rearrange, remove or add `else`/`else if` blocks.
 
 ```C
 // good
 int f() {
   if (cond) {
      statement;
-  } else {
+  }
+  else if (otherCond) {
+     statement;
+  }
+  else {
      statement;
   }
 }
 
-// bad
+// bad: opening braces on new line; braces indented differently than code before and after.
 int f()
 {
   if (cond)
