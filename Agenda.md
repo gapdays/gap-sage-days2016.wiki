@@ -8,21 +8,21 @@
 
 * Tuesday
   * 10:00: Nicolas Thiery, Volker Braun, "Contributing to Sage"  
-  * 10:45: Max Horn, Alex Konovalov, Markus Pfeiffer, "Contributing to GAP"
+  * 10:45: Max Horn, Olexandr Konovalov, Markus Pfeiffer, "Contributing to GAP"
            possibly with discussion of certain details
   * 14:00: Discussion: Detach GAP User/Lib Interface
            (This is on Tuesday to maybe give people some time to think on points raised during Volker's talk)
-  * 15:00: GAP internals meeting (Max, Reimer, Steve, Chris, Markus, Alex, James, etc?)
+  * 15:00: GAP internals meeting (Max, Reimer, Steve, Chris, Markus, Olexandr, James, etc?)
   * 16:00: Julia/Transpiler/Interfacing with other software?
            (This is somewhat related to the previous topic)
 
 * Wednesday
-  * 10:00: Max, Alex, Sebastian: Join several release tools (and if people are interested in [ReleaseTools](https://github.com/fingolfin/ReleaseTools), we can also give a brief demo how to use it to make a package release super-easy, at leasst for packages hosted on GitHub).
+  * 10:00: Max, Olexandr, Sebastian: Join several release tools (and if people are interested in [ReleaseTools](https://github.com/fingolfin/ReleaseTools), we can also give a brief demo how to use it to make a package release super-easy, at leasst for packages hosted on GitHub).
   * 11:30: Nicolas, Sebastian, Luca: Docker containers
 
 * Thursday
   * 11:00-13:00, 16:00--open end: Max, Chris, Markus: *hack* on the datastructures package
-  * 14:00: Alex, Chris, Markus, Max, Reimer, Steve: plan concrete steps for HPC-GAP merger
+  * 14:00: Olexandr, Chris, Markus, Max, Reimer, Steve: plan concrete steps for HPC-GAP merger
   * 16:00: All who are there: report on activities
            (possibly Friday morning, but Max is already gone)
 
