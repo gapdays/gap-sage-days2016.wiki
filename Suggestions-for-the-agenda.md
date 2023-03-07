@@ -109,8 +109,8 @@ Please edit and add your suggestions
 * e.g. could GAP interface to Normaliz be used in Sage with minimum effort?
 
 #### Training materials for the next CoDiMa Training School
-* GAP Software Carpentry lesson - contributors welcome (see https://github.com/alex-konovalov/gap-lesson)
-* SageMath Software Carpentry lesson - initial setup (done at https://github.com/alex-konovalov/sage-lesson) 
+* GAP Software Carpentry lesson - contributors welcome (see https://github.com/carpentries-incubator/gap-lesson)
+* SageMath Software Carpentry lesson - initial setup (done at https://github.com/carpentries-incubator/sage-lesson) 
 
 #### Final reporting 
 * Write a report and/or blog post together, while we all will be there
